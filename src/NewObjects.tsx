@@ -1,7 +1,7 @@
 /*
  * Articles enchantés de qualité pour l'apothicairerie.
  * Chaque objet a ses graphismes CSS soignés et son histoire unique.
- * Créé par Hylst — Geoffroy.
+ * Créé par Hylst : Geoffroy.
  */
 
 import { type MouseEvent, type ReactNode } from "react";
@@ -57,8 +57,8 @@ function fire(
 const OWL_STORY: Story = {
   id: "owl-ink",
   category: "Herbes & Simples",
-  title: "Encrier de hibou — plume d'écriture enchantée",
-  text: "L'encre sent la pluie d'automne et le papier vieilli. La plume, elle, écrit toute seule dès qu'on lui tourne le dos — des poèmes, des adresses, et parfois une recette qu'on n'a pas demandée. Ne pas la laisser près d'un contrat.",
+  title: "Encrier de hibou : plume d'écriture enchantée",
+  text: "L'encre sent la pluie d'automne et le papier vieilli. La plume, elle, écrit toute seule dès qu'on lui tourne le dos : des poèmes, des adresses, et parfois une recette qu'on n'a pas demandée. Ne pas la laisser près d'un contrat.",
 };
 
 export function OwlInkwell({ onInspect, discovered }: ObjectProps) {
@@ -93,7 +93,7 @@ export function OwlInkwell({ onInspect, discovered }: ObjectProps) {
 const BELL_STORY: Story = {
   id: "counter-bell",
   category: "Herbes & Simples",
-  title: "Cloche de comptoir — le seul appel entendu",
+  title: "Cloche de comptoir : le seul appel entendu",
   text: "Son tintement traverse les murs, les étagères et parfois le temps lui-même. Maître Hylst l'entend jusque dans ses rêves ; Grimoire, lui, fait semblant de dormir. Trois coups pour une commande, deux pour un conseil, un seul pour dire merci.",
 };
 
@@ -127,7 +127,7 @@ export function CounterBell({ onInspect, discovered }: ObjectProps) {
 const ROSE_STORY: Story = {
   id: "ever-rose",
   category: "Potions & Élixirs",
-  title: "Rose éternelle — fleur sous cloche de verre",
+  title: "Rose éternelle : fleur sous cloche de verre",
   text: "Cueillie un mardi de 1743, elle n'a jamais fané. Son parfum change selon l'heure : lavande à l'aube, cire d'abeille à midi, et à minuit, une odeur qu'on ne retrouve nulle part ailleurs. Certains clients viennent juste pour la respirer.",
 };
 
@@ -173,7 +173,7 @@ export function EverRose({ onInspect, discovered }: ObjectProps) {
 const HOURGLASS_STORY: Story = {
   id: "hourglass",
   category: "Potions & Élixirs",
-  title: "Sablier enchanté — grains d'or et patience",
+  title: "Sablier enchanté : grains d'or et patience",
   text: "On dit qu'il compte le temps qu'il reste, et non celui qui passe. Ses grains d'or tombent avec un son de carillon minuscule, comme si chaque seconde était une petite pièce jetée dans le puits du monde. Ne pas le retourner : il se fâche.",
 };
 
@@ -213,8 +213,8 @@ export function Hourglass({ onInspect, discovered }: ObjectProps) {
 const CRYSTAL_STORY: Story = {
   id: "crystal-ball",
   category: "L'Atelier",
-  title: "Boule de cristal — voyance sur commande",
-  text: "Posée sur son pied torsadé en laiton, elle montre ce qu'on n'a pas encore osé demander. Les jours de pluie, elle affiche des nuages ; les jours de chance, des pièces d'or qui tournent. Le mardi, elle refuse de travailler — jour de repos des oracles.",
+  title: "Boule de cristal : voyance sur commande",
+  text: "Posée sur son pied torsadé en laiton, elle montre ce qu'on n'a pas encore osé demander. Les jours de pluie, elle affiche des nuages ; les jours de chance, des pièces d'or qui tournent. Le mardi, elle refuse de travailler, jour de repos des oracles.",
 };
 
 export function CrystalBall({ onInspect, discovered }: ObjectProps) {
@@ -253,7 +253,7 @@ export function CrystalBall({ onInspect, discovered }: ObjectProps) {
 const PENDULUM_STORY: Story = {
   id: "pendulum",
   category: "L'Atelier",
-  title: "Pendule de sourcier — poids de laiton",
+  title: "Pendule de sourcier : poids de laiton",
   text: "Son fil est en crin de licorne, son poids en laiton fondu un jour d'éclipse. Il oscille trois fois avant de répondre : oui, non, ou « pas maintenant ». Les apprentis le consultent pour savoir s'ils ont le droit de déjeuner.",
 };
 
@@ -285,8 +285,8 @@ export function Pendulum({ onInspect, discovered }: ObjectProps) {
 const CANDELABRA_STORY: Story = {
   id: "candelabra",
   category: "L'Atelier",
-  title: "Bougeoir à trois branches — veilleuse de l'atelier",
-  text: "Trois flammes pour trois veilles : celle de la cuisine, celle du laboratoire, celle des rêves. Maître Hylst dit que si l'une d'elles s'éteint sans raison, c'est qu'un client a menti quelque part dans le village — et il faudra retrouver lequel.",
+  title: "Bougeoir à trois branches : veilleuse de l'atelier",
+  text: "Trois flammes pour trois veilles : celle de la cuisine, celle du laboratoire, celle des rêves. Maître Hylst dit que si l'une d'elles s'éteint sans raison, c'est qu'un client a menti quelque part dans le village, et il faudra retrouver lequel.",
 };
 
 export function Candelabra({ onInspect, discovered }: ObjectProps) {
@@ -330,7 +330,7 @@ export function Candelabra({ onInspect, discovered }: ObjectProps) {
 const LANTERN_STORY: Story = {
   id: "marsh-lantern",
   category: "Curiosités",
-  title: "Lanterne du marais — feu tranquille",
+  title: "Lanterne du marais : feu tranquille",
   text: "Dans son chapeau d'étain, une flamme verte veille sur la nuit. On dit qu'elle suit les chemins humides, éclaire les pas perdus et fait rire les grenouilles. La pluie la lave, le vent la polit, et le marais la garde comme un secret bienveillant.",
 };
 
@@ -367,7 +367,7 @@ export function LanternMarsh({ onInspect, discovered }: ObjectProps) {
 const MIRROR_STORY: Story = {
   id: "moon-mirror",
   category: "Curiosités",
-  title: "Miroir de lune — reflet de velours",
+  title: "Miroir de lune : reflet de velours",
   text: "Ce miroir rond renvoie les visages avec une demi-seconde de retard, juste assez pour laisser la pensée arriver avant l'image. Les soirs calmes, il montre une lune plus douce que la vraie. Les clients y cherchent des réponses, mais y trouvent surtout de la poésie.",
 };
 
@@ -403,7 +403,7 @@ export function MoonMirror({ onInspect, discovered }: ObjectProps) {
 const FIREFLY_STORY: Story = {
   id: "firefly-jar",
   category: "Curiosités",
-  title: "Jarre à lucioles — petit or vivant",
+  title: "Jarre à lucioles : petit or vivant",
   text: "Une poignée de lucioles y répète chaque soir le même ballet, comme un chœur minuscule. Lorsqu'on secoue doucement la jarre, elles dessinent des constellations, des virgules d'or et parfois le prénom de quelqu'un qui manque.",
 };
 
@@ -441,7 +441,7 @@ export function FireflyJar({ onInspect, discovered }: ObjectProps) {
 const MUSHROOM_STORY: Story = {
   id: "mushroom-cluster",
   category: "Curiosités",
-  title: "Champignons des sous-bois — lueur de mousse",
+  title: "Champignons des sous-bois : lueur de mousse",
   text: "Trois chapeaux couleur de brume poussent sur un coussin de mousse. Ils ne se mangent pas, mais ils éclairent les idées quand on les regarde trop longtemps. Les taupes les considèrent comme des lampadaires et les escargots comme des places publiques.",
 };
 
@@ -476,7 +476,7 @@ export function MushroomCluster({ onInspect, discovered }: ObjectProps) {
 const ASTROLABE_STORY: Story = {
   id: "astrolabe-bronze",
   category: "Curiosités",
-  title: "Astrolabe de bronze — compas des brumes",
+  title: "Astrolabe de bronze : compas des brumes",
   text: "Ses anneaux imbriqués pivotent en silence pour calculer la position des étoiles invisibles. Maître Hylst l'utilise pour savoir de quel côté du ciel les vents magiques vont souffler la semaine prochaine.",
 };
 
@@ -544,7 +544,7 @@ export function SealingWaxSet({ onInspect, discovered }: ObjectProps) {
 const PRISM_STORY: Story = {
   id: "crystal-prism",
   category: "Curiosités",
-  title: "Prisme de lune — diviseur de songes",
+  title: "Prisme de lune : diviseur de songes",
   text: "Un bloc de quartz taillé à huit faces. Traversé par un rayon de lune, il projette sur le plancher de la boutique des arcs-en-ciel de couleurs froides (indigo, céladon, argent, mauve) qui dansent lentement.",
 };
 
@@ -580,7 +580,7 @@ export function CrystalPrism({ onInspect, discovered }: ObjectProps) {
 const HEART_STORY: Story = {
   id: "heart-philtre",
   category: "Potions & Élixirs",
-  title: "Philtre de Souvenir — fiole rubis",
+  title: "Philtre de Souvenir : fiole rubis",
   text: "Sa forme d'amphore retient un liquide tiède qui bat au rythme d'un pouls lointain. Quiconque en respire le bouchon se rappelle instantanément le goût de son premier gâteau d'anniversaire.",
 };
 
@@ -614,7 +614,7 @@ export function HeartPhiltre({ onInspect, discovered }: ObjectProps) {
 const TEA_STORY: Story = {
   id: "tea-tin",
   category: "Herbes & Simples",
-  title: "Boîte à Thé des Brumes — laiton vieilli",
+  title: "Boîte à Thé des Brumes : laiton vieilli",
   text: "Contient un thé vert aux bourgeons de jasmin et fleurs de pêcher. L'étiquette jure qu'une tasse bue sous un pommier guérit la timidité et donne une voix magnifique pour chanter.",
 };
 
@@ -646,7 +646,7 @@ export function TeaTin({ onInspect, discovered }: ObjectProps) {
 const TOKEN_STORY: Story = {
   id: "token-stack",
   category: "L'Atelier",
-  title: "Jetons de Comptoir — buis & os gravés",
+  title: "Jetons de Comptoir : buis & os gravés",
   text: "Ces disques de buis et d'os gravés servent de monnaie d'échange entre alchimistes. Chaque symbole correspond à une dette de sel, un prêt de grimoire ou une promesse de ne pas faire exploser la vallée.",
 };
 

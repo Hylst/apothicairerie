@@ -90,7 +90,7 @@ const potions: Potion[] = [
     story: {
       id: "belladone",
       category: "Potions & Élixirs",
-      title: "Belladone Violette — fiole n° 3",
+      title: "Belladone Violette : fiole n° 3",
       text: "Une goutte suffit à approfondir l'encre du crépuscule et à faire taire les ombres bavardes. Maître Hylst la réserve aux poètes insomniaques et aux miroirs trop curieux. On jure l'avoir entendue fredonner, certaines nuits sans lune.",
     },
     shape: "tall",
@@ -109,8 +109,8 @@ const potions: Potion[] = [
     story: {
       id: "feu-follet",
       category: "Potions & Élixirs",
-      title: "Tonique Feu-Follet — ambre vive",
-      text: "Des lucioles d'ambre suspendues dans un philtre épais comme du miel d'octobre. Deux gorgées et vos idées noires prennent feu — gentiment. Ne pas servir aux dragons : ils trouvent ça fade et le font savoir.",
+      title: "Tonique Feu-Follet : ambre vive",
+      text: "Des lucioles d'ambre suspendues dans un philtre épais comme du miel d'octobre. Deux gorgées et vos idées noires prennent feu, gentiment. Ne pas servir aux dragons : ils trouvent ça fade et le font savoir.",
     },
     shape: "round",
     width: "5.2rem",
@@ -128,7 +128,7 @@ const potions: Potion[] = [
     story: {
       id: "emeraude",
       category: "Potions & Élixirs",
-      title: "Élixir d'Émeraude — soin des cœurs froissés",
+      title: "Élixir d'Émeraude : soin des cœurs froissés",
       text: "Mousse pilée, rosée d'argent et une patience verte qui recoud aussi bien les genoux écorchés que les serments rompus. Recette transmise par la grand-tante de Geoffroy, qui soignait les loups en hiver et les chagrins en toute saison.",
     },
     shape: "flask",
@@ -147,7 +147,7 @@ const potions: Potion[] = [
     story: {
       id: "sommeil",
       category: "Potions & Élixirs",
-      title: "Sommeil de Verre Bleu — eau de lune distillée",
+      title: "Sommeil de Verre Bleu : eau de lune distillée",
       text: "Pour des rêves aux bords nets et aux fins heureuses. Distillée sous la pleine lune dans un alambic qui ronronne. Avertissement de l'étiquette : « Peut provoquer des réveils souriants et une tendresse inexpliquée pour les nuages. »",
     },
     shape: "square",
@@ -169,8 +169,8 @@ const jars: Jar[] = [
     story: {
       id: "sel-etoiles",
       category: "Herbes & Simples",
-      title: "Sel d'Étoiles — récolte de la comète de 1817",
-      text: "Des flocons minéraux qui scintillent encore du ciel dont ils sont tombés. Indispensable aux cercles de protection, excellent dans la soupe d'hiver. Maître Hylst affirme qu'une pincée rend les adieux moins lourds — personne n'a osé vérifier.",
+      title: "Sel d'Étoiles : récolte de la comète de 1817",
+      text: "Des flocons minéraux qui scintillent encore du ciel dont ils sont tombés. Indispensable aux cercles de protection, excellent dans la soupe d'hiver. Maître Hylst affirme qu'une pincée rend les adieux moins lourds. Personne n'a osé vérifier.",
     },
     width: "4.8rem",
     height: "7.9rem",
@@ -186,7 +186,7 @@ const jars: Jar[] = [
     story: {
       id: "mandragore",
       category: "Herbes & Simples",
-      title: "Fil de Mandragore — racines tressées",
+      title: "Fil de Mandragore : racines tressées",
       text: "Tressées à trois brins pour empêcher les sortilèges de prendre la poudre d'escampette. Les racines ont été cueillies à l'aube, avec des excuses polies et du miel en dédommagement. Elles boudent encore un peu, mais tiennent parole.",
     },
     width: "5.2rem",
@@ -203,8 +203,8 @@ const jars: Jar[] = [
     story: {
       id: "petales",
       category: "Herbes & Simples",
-      title: "Pétales Écarlates — fleurs de mémoire",
-      text: "Des fleurs pressées qu'on ajoute quand une potion doit se souvenir d'un nom, d'un visage ou d'une promesse. Cueillies dans le jardin d'une sorcière amoureuse — d'où leur entêtement légendaire et leur parfum de lettre jamais envoyée.",
+      title: "Pétales Écarlates : fleurs de mémoire",
+      text: "Des fleurs pressées qu'on ajoute quand une potion doit se souvenir d'un nom, d'un visage ou d'une promesse. Cueillies dans le jardin d'une sorcière amoureuse, d'où leur entêtement légendaire et leur parfum de lettre jamais envoyée.",
     },
     width: "4.6rem",
     height: "7.4rem",
@@ -222,8 +222,8 @@ const herbs: Herb[] = [
     story: {
       id: "menthe-lune",
       category: "Herbes & Simples",
-      title: "Menthe-Lune — feuilles pâles du verger nocturne",
-      text: "Elle adoucit les fumées et aiguise la seconde vue. Récoltée uniquement quand la lune se regarde dans la rivière. En tisane, elle donne envie de pardonner — l'apothicaire en glisse parfois dans le thé des clients fâchés.",
+      title: "Menthe-Lune : feuilles pâles du verger nocturne",
+      text: "Elle adoucit les fumées et aiguise la seconde vue. Récoltée uniquement quand la lune se regarde dans la rivière. En tisane, elle donne envie de pardonner ; l'apothicaire en glisse parfois dans le thé des clients fâchés.",
     },
     accent: "#b9f6d0",
     tilt: -8,
@@ -235,7 +235,7 @@ const herbs: Herb[] = [
     story: {
       id: "rue-argent",
       category: "Herbes & Simples",
-      title: "Rue d'Argent — gardienne des seuils",
+      title: "Rue d'Argent : gardienne des seuils",
       text: "Des brins amers qui tiennent les malédictions à la porte, comme un videur poli mais ferme. Suspendue au linteau, elle éternue quand un menteur entre. Le facteur du village la trouve très vexante.",
     },
     accent: "#cad7ff",
@@ -248,8 +248,8 @@ const herbs: Herb[] = [
     story: {
       id: "thym-reves",
       category: "L'Atelier",
-      title: "Thym des Rêves — petites fleurs bleues",
-      text: "Infusé au coucher, il rend les rêves lucides et navigables. Les somnambules du canton lui doivent leurs plus beaux voyages — et la boulangère, sa recette de brioche aperçue en songe chez un roi des nuages.",
+      title: "Thym des Rêves : petites fleurs bleues",
+      text: "Infusé au coucher, il rend les rêves lucides et navigables. Les somnambules du canton lui doivent leurs plus beaux voyages, et la boulangère, sa recette de brioche aperçue en songe chez un roi des nuages.",
     },
     accent: "#98c7ff",
     tilt: -3,
@@ -267,16 +267,45 @@ const whispers = [
   "Le mortier broie aussi les mauvais souvenirs, sur ordonnance uniquement.",
   "Au tiroir du bas dort une étiquette vierge qui attend l'herbe qu'on n'a pas encore découverte.",
   "L'alambic siffle une berceuse différente selon l'humeur de la lune.",
-  "La balance pèse aussi les promesses — mais elle préfère ne pas en parler.",
+  "La balance pèse aussi les promesses, mais elle préfère ne pas en parler.",
 ];
 
 const TOTAL_DISCOVERIES = 33;
+
+const SAVE_KEY = "apothicairerie:v1";
+
+type SaveData = { discovered: string[]; onboarding: boolean };
+
+function readSave(): SaveData {
+  try {
+    const raw = localStorage.getItem(SAVE_KEY);
+    if (!raw) return { discovered: [], onboarding: false };
+    const data = JSON.parse(raw) as Partial<SaveData>;
+    return {
+      discovered: Array.isArray(data.discovered)
+        ? data.discovered.filter((id): id is string => typeof id === "string")
+        : [],
+      onboarding: data.onboarding === true,
+    };
+  } catch {
+    return { discovered: [], onboarding: false };
+  }
+}
+
+const SAVED = readSave();
 
 const initialStory: Story = {
   id: "welcome",
   category: "Le Grimoire du Comptoir",
   title: "Bienvenue à l'Apothicairerie de Racine-de-Lune",
-  text: "Poussez la porte sans bruit : les fioles dorment d'un œil. Touchez une potion, un bocal, une herbe, le grimoire ou le chat — chaque chose ici a une histoire, et certaines acceptent de la raconter.",
+  text: "Poussez la porte sans bruit : les fioles dorment d'un œil. Touchez une potion, un bocal, une herbe, le grimoire ou le chat : chaque chose ici a une histoire, et certaines acceptent de la raconter.",
+};
+
+const resetStory: Story = {
+  id: "reset",
+  category: "Le Grimoire du Comptoir",
+  title: "Le registre repart à neuf",
+  text: "Les 33 fiches ont été rendues au silence. Reprenez l'inventaire à votre rythme : chaque objet touché s'inscrit de nouveau au registre, et la progression reste gardée sur cet appareil.",
 };
 
 const dustMotes = Array.from({ length: 34 }, (_, index) => ({
@@ -293,15 +322,16 @@ const runes = ["ᚠ", "ᚢ", "ᚦ", "ᚱ", "ᚲ", "ᛟ", "ᛉ", "ᛗ"];
 /* ------------------------------ Application ------------------------------ */
 
 export default function App() {
-  const [onboardingDone, setOnboardingDone] = useState(false);
+  const [onboardingDone, setOnboardingDone] = useState(SAVED.onboarding);
   const [story, setStory] = useState<Story>(initialStory);
   const [storyKey, setStoryKey] = useState(0);
   const [whisperIndex, setWhisperIndex] = useState(0);
   const [musicOn, setMusicOn] = useState(false);
   const [sfxOn, setSfxOn] = useState(true);
-  const [discovered, setDiscovered] = useState<Set<string>>(new Set());
+  const [discovered, setDiscovered] = useState<Set<string>>(() => new Set(SAVED.discovered));
   const [fxEvents, setFxEvents] = useState<FxEvent[]>([]);
   const [panelOpen, setPanelOpen] = useState(false);
+  const [resetKey, setResetKey] = useState(0);
 
   useEffect(() => {
     const id = window.setInterval(() => {
@@ -309,6 +339,18 @@ export default function App() {
     }, 11000);
     return () => window.clearInterval(id);
   }, []);
+
+  // Progression gardée sur l'appareil
+  useEffect(() => {
+    try {
+      localStorage.setItem(SAVE_KEY, JSON.stringify({
+        discovered: [...discovered],
+        onboarding: onboardingDone,
+      } satisfies SaveData));
+    } catch {
+      /* stockage indisponible : la visite reste jouable */
+    }
+  }, [discovered, onboardingDone]);
 
   const inspect: InspectHandler = ({ story: nextStory, sfx, fx }, event) => {
     playSfx(sfx);
@@ -355,6 +397,22 @@ export default function App() {
     setMusicEnabled(true);
   };
 
+  const resetProgress = () => {
+    if (discovered.size > 0 && !window.confirm("Effacer les découvertes et repartir à zéro ?")) return;
+    setDiscovered(new Set());
+    setResetKey((k) => k + 1);
+    setStory(resetStory);
+    setStoryKey((k) => k + 1);
+    setPanelOpen(true);
+    playSfx("page");
+    try {
+      localStorage.removeItem(SAVE_KEY);
+      localStorage.removeItem("apothicairerie:favorites:v1");
+    } catch {
+      /* stockage indisponible */
+    }
+  };
+
   return (
     <>
       {!onboardingDone && <Onboarding onComplete={finishOnboarding} />}
@@ -371,6 +429,7 @@ export default function App() {
           sfxOn={sfxOn}
           onToggleMusic={toggleMusic}
           onToggleSfx={toggleSfx}
+          onReset={resetProgress}
           discovered={discovered.size}
         />
 
@@ -384,19 +443,27 @@ export default function App() {
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-sm leading-6 text-[#d8c69d] sm:text-base">
               Depuis trois générations, la famille de Maître Hylst embouteille l'impossible. Les potions y fredonnent,
-              les herbes y rêvent, et le chat tient les comptes — à sa manière.
+              les herbes y rêvent, et le chat tient les comptes, à sa manière.
             </p>
             <p key={whisperIndex} className="whisper mx-auto mt-4 max-w-xl font-serif text-xs italic text-[#b9a06a] sm:text-sm">
               ✦ {whispers[whisperIndex]}
+            </p>
+            <p className="mx-auto mt-3 max-w-xl font-serif text-xs leading-5 text-[#cdaa64] sm:text-sm">
+              {discovered.size >= TOTAL_DISCOVERIES
+                ? "Registre complet : les 33 découvertes sont consignées. Utilisez le bouton ↺ pour repartir à zéro."
+                : "Objectif : toucher les 33 objets de la boutique pour remplir le registre. La progression est gardée sur cet appareil."}
             </p>
           </header>
 
           <ApothecaryShelf onInspect={inspect} discovered={discovered} />
 
-          <GrandRecipeBook />
+          <GrandRecipeBook resetKey={resetKey} />
 
-        <footer className="relative z-10 pb-24 pt-6 text-center font-serif text-xs tracking-[0.22em] text-[#9b8254]">
-          ❦ Conçu &amp; enchanté par <span className="text-[#e5c06a]">Hylst — Geoffroy</span> ❦
+        <footer className="relative z-10 pb-44 pt-6 text-center font-serif text-xs tracking-[0.22em] text-[#9b8254] sm:pb-24">
+          ❦ Conçu &amp; enchanté par <span className="text-[#e5c06a]">Geoffroy Streit (Hylst)</span> ❦
+          <span className="mt-2 block text-[0.68rem] normal-case tracking-normal text-[#8f774d]">
+            avec l'aide d'une intelligence artificielle. Graphismes générés par IA.
+          </span>
         </footer>
       </section>
 
@@ -417,22 +484,24 @@ function TopBar({
   sfxOn,
   onToggleMusic,
   onToggleSfx,
+  onReset,
   discovered,
 }: {
   musicOn: boolean;
   sfxOn: boolean;
   onToggleMusic: () => void;
   onToggleSfx: () => void;
+  onReset: () => void;
   discovered: number;
 }) {
   const percent = Math.round((discovered / TOTAL_DISCOVERIES) * 100);
   return (
-    <div className="fixed left-0 right-0 top-0 z-30 flex items-center justify-between gap-3 px-3 py-3 sm:px-6 sm:py-4">
+    <div className="fixed left-0 right-0 top-0 z-30 flex items-center justify-between gap-2 bg-gradient-to-b from-[#120a10] via-[#120a10]/95 to-transparent px-2 pb-6 pt-2 sm:gap-3 sm:px-6 sm:pb-8 sm:pt-4">
       <div className="discovery-pill">
         <span className="discovery-icon" aria-hidden="true">📜</span>
         <div className="flex flex-col">
           <span className="discovery-label">Découvertes</span>
-          <span className="discovery-count">
+          <span className="discovery-count" aria-live="polite">
             {discovered} <span className="opacity-60">/ {TOTAL_DISCOVERIES}</span>
           </span>
         </div>
@@ -441,7 +510,17 @@ function TopBar({
         </div>
       </div>
 
-      <div className="flex gap-2">
+      <div className="flex gap-1.5 sm:gap-2">
+        <button
+          type="button"
+          onClick={onReset}
+          className="audio-toggle"
+          aria-label="Recommencer les découvertes et effacer la progression"
+          title="Recommencer les découvertes"
+        >
+          <span aria-hidden="true">↺</span>
+          <span className="hidden sm:inline">Recommencer</span>
+        </button>
         <button
           type="button"
           onClick={onToggleMusic}
@@ -788,7 +867,7 @@ function HerbBundle({
 const CANDLE_STORY: Story = {
   id: "candle",
   category: "Potions & Élixirs",
-  title: "Bougie noire — cire d'abeilles de minuit",
+  title: "Bougie noire : cire d'abeilles de minuit",
   text: "Sa flamme penche toujours vers la fiole qui réclame de l'attention, tel un index discret. Elle brûle depuis onze ans sans raccourcir d'un pouce ; Maître Hylst la soupçonne d'avoir conclu un arrangement avec le temps lui-même.",
 };
 
@@ -817,7 +896,7 @@ function Candle({ onInspect, discovered }: { onInspect: InspectHandler; discover
 const BOOK_STORY: Story = {
   id: "book",
   category: "L'Atelier",
-  title: "Le Grimoire des Recettes — page 214",
+  title: "Le Grimoire des Recettes : page 214",
   text: "On y lit un Cordial de Menthe-Lune : trois tours de cuillère exactement, jamais de cuillère en fer, et chanter faux est autorisé mais déconseillé. Le grimoire tourne ses pages tout seul quand il s'ennuie, et corne celles qu'il trouve médiocres. Il est très fier de la page 214.",
 };
 
@@ -860,8 +939,8 @@ function RecipeBook({ onInspect, discovered }: { onInspect: InspectHandler; disc
 const MORTAR_STORY: Story = {
   id: "mortar",
   category: "L'Atelier",
-  title: "Mortier & pilon — granit des collines chantantes",
-  text: "Une vapeur verte s'élève de la menthe-lune, de la rue et du sel d'étoiles fraîchement broyés. Le mortier ronronne presque sous le pilon — il a appris ça du chat. Sur ordonnance uniquement, il broie aussi les mauvais souvenirs.",
+  title: "Mortier & pilon : granit des collines chantantes",
+  text: "Une vapeur verte s'élève de la menthe-lune, de la rue et du sel d'étoiles fraîchement broyés. Le mortier ronronne presque sous le pilon ; il a appris ça du chat. Sur ordonnance uniquement, il broie aussi les mauvais souvenirs.",
 };
 
 function MortarPestle({ onInspect, discovered }: { onInspect: InspectHandler; discovered: Set<string> }) {
@@ -891,8 +970,8 @@ function MortarPestle({ onInspect, discovered }: { onInspect: InspectHandler; di
 const DRAWER_STORY: Story = {
   id: "drawer",
   category: "L'Atelier",
-  title: "Tiroir de chêne — bric-à-brac essentiel",
-  text: "Bouchons de rechange, ficelle de lin, cuillères ébréchées et des étiquettes vierges qui attendent les herbes qu'on n'a pas encore découvertes. Tout au fond dort une clé qui n'ouvre rien — pour l'instant. Maître Hylst dit qu'elle attend sa serrure comme d'autres attendent l'amour.",
+  title: "Tiroir de chêne : bric-à-brac essentiel",
+  text: "Bouchons de rechange, ficelle de lin, cuillères ébréchées et des étiquettes vierges qui attendent les herbes qu'on n'a pas encore découvertes. Tout au fond dort une clé qui n'ouvre rien, pour l'instant. Maître Hylst dit qu'elle attend sa serrure comme d'autres attendent l'amour.",
 };
 
 function SmallDrawer({ onInspect, discovered }: { onInspect: InspectHandler; discovered: Set<string> }) {
@@ -922,7 +1001,7 @@ function SmallDrawer({ onInspect, discovered }: { onInspect: InspectHandler; dis
 const ALAMBIC_STORY: Story = {
   id: "alambic",
   category: "L'Atelier",
-  title: "Alambic de cuivre — siffleur officiel",
+  title: "Alambic de cuivre : siffleur officiel",
   text: "Il distille l'eau de lune, les promesses tenues et parfois les confessions. Son sifflet change d'air selon ce qu'on y verse : une polka pour le bonheur, un nocturne pour les chagrins. Maître Hylst lui a appris trois berceuses ; il les fredonne en cachette quand la boutique dort.",
 };
 
@@ -962,8 +1041,8 @@ function Alambic({ onInspect, discovered }: { onInspect: InspectHandler; discove
 const BALANCE_STORY: Story = {
   id: "balance",
   category: "L'Atelier",
-  title: "Balance d'apothicaire — la juste mesure",
-  text: "Ses plateaux pèsent aussi les promesses, les regrets et les sels rares. Le pointeur penche toujours légèrement vers la vérité — d'où sa réputation auprès des marchands honnêtes et son inimitié farouche avec les politiciens.",
+  title: "Balance d'apothicaire : la juste mesure",
+  text: "Ses plateaux pèsent aussi les promesses, les regrets et les sels rares. Le pointeur penche toujours légèrement vers la vérité, d'où sa réputation auprès des marchands honnêtes et son inimitié farouche avec les politiciens.",
 };
 
 function Balance({ onInspect, discovered }: { onInspect: InspectHandler; discovered: Set<string> }) {

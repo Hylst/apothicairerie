@@ -1,7 +1,7 @@
 /*
- * Effets visuels au clic — un effet sur-mesure par type d'objet.
+ * Effets visuels au clic - un effet sur-mesure par type d'objet.
  * Particules, ondes, runes, feuilles, cœurs, étincelles…
- * Créé par Hylst — Geoffroy.
+ * Créé par Hylst - Geoffroy.
  */
 
 import { useEffect, useMemo, useState } from "react";

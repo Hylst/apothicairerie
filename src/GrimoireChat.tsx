@@ -1,7 +1,7 @@
 /*
- * Grimoire, le chat gardien — en bas de page, fixe, regarde le curseur.
+ * Grimoire, le chat gardien - en bas de page, fixe, regarde le curseur.
  * Ronronne au survol. Parle au clic.
- * Créé par Hylst — Geoffroy.
+ * Créé par Hylst - Geoffroy.
  */
 
 import { useEffect, useMemo, useRef, useState } from "react";

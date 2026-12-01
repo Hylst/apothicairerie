@@ -1,6 +1,6 @@
 /*
- * Onboarding narratif — quatre scènes pour entrer dans la boutique.
- * Créé par Hylst — Geoffroy.
+ * Onboarding narratif : quatre scènes pour entrer dans la boutique.
+ * Créé par Hylst : Geoffroy.
  */
 
 import { useEffect, useState } from "react";
@@ -22,7 +22,7 @@ const SCENES: Scene[] = [
     id: "door",
     emoji: "🌙",
     title: "Une porte sous la lune",
-    text: "Il est minuit moins le quart, et vous voilà devant une porte que personne d'autre ne semble voir. Au-dessus, une enseigne grince doucement : « Apothicairerie de Racine-de-Lune — entrez sans bruit, les fioles dorment d'un œil ».",
+    text: "Il est minuit moins le quart, et vous voilà devant une porte que personne d'autre ne semble voir. Au-dessus, une enseigne grince doucement : « Apothicairerie de Racine-de-Lune, entrez sans bruit, les fioles dorment d'un œil ».",
     hint: "Frappez trois fois",
     visual: "door",
   },
@@ -46,7 +46,7 @@ const SCENES: Scene[] = [
     id: "cat",
     emoji: "🐈‍⬛",
     title: "Grimoire vous a vu",
-    text: "Un chat noir sort de derrière les bocaux. Il s'appelle Grimoire, il connaît toutes les recettes par cœur, et il refuse de les vendre par principe. Il vous fait un clin d'œil — bienvenue, vous êtes un·e client·e officiel·le.",
+    text: "Un chat noir sort de derrière les bocaux. Il s'appelle Grimoire, il connaît toutes les recettes par cœur, et il refuse de les vendre par principe. Il vous fait un clin d'œil : bienvenue, vous êtes un·e client·e officiel·le. Le registre attend 33 découvertes, une par objet touché.",
     hint: "Entrez dans la boutique",
     visual: "cat",
   },
@@ -59,6 +59,17 @@ export function Onboarding({ onComplete }: { onComplete: () => void }) {
   useEffect(() => {
     playSfx("chime");
   }, []);
+
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setLeaving(true);
+        window.setTimeout(onComplete, 400);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [onComplete]);
 
   const scene = SCENES[index];
   const isLast = index === SCENES.length - 1;
@@ -81,7 +92,7 @@ export function Onboarding({ onComplete }: { onComplete: () => void }) {
   };
 
   return (
-    <div className={cn("onboarding-root", leaving && "onboarding-leaving")} role="dialog" aria-label="Bienvenue à l'Apothicairerie">
+    <div className={cn("onboarding-root", leaving && "onboarding-leaving")} role="dialog" aria-modal="true" aria-label="Bienvenue à l'Apothicairerie">
       <div className="onboarding-backdrop" aria-hidden="true" />
       <OnboardingStars />
       <div className="onboarding-card" key={scene.id}>

@@ -1,8 +1,8 @@
 /*
- * Moteur audio de l'Apothicairerie — généré par synthèse Web Audio.
+ * Moteur audio de l'Apothicairerie - généré par synthèse Web Audio.
  * Musique d'ambiance mystique (nappe, carillon pentatonique, bourdon grave)
  * et bruitages : verre, bulles, parchemin, mortier, clochette, ronron, bois.
- * Créé par Hylst — Geoffroy.
+ * Créé par Hylst - Geoffroy.
  */
 
 export type SfxName =

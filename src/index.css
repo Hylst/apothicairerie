@@ -5199,3 +5199,124 @@ select {
     font-size: 1.5rem;
   }
 }
+
+/* Petits écrans en hauteur : l'introduction doit tenir sans bouton coupé */
+@media (max-height: 720px) {
+  .onboarding-root {
+    align-items: flex-start;
+    overflow-y: auto;
+    padding: 0.5rem;
+  }
+
+  .onboarding-card {
+    margin: auto;
+    max-height: calc(100dvh - 1rem);
+    overflow-y: auto;
+    padding: 1rem 1.1rem;
+  }
+
+  .onboarding-crest,
+  .onboarding-progress {
+    display: none;
+  }
+
+  .ob-visual {
+    width: 7rem;
+    height: 7rem;
+  }
+
+  .ob-door-frame {
+    width: 3.8rem;
+    height: 5.2rem;
+  }
+
+  .onboarding-eyebrow {
+    margin-top: 0.4rem;
+    font-size: 0.62rem;
+  }
+
+  .onboarding-title {
+    font-size: 1.4rem;
+  }
+
+  .onboarding-text {
+    margin-top: 0.55rem;
+    font-size: 0.85rem;
+    line-height: 1.45;
+  }
+
+  .onboarding-actions {
+    margin-top: 0.9rem;
+  }
+}
+
+.onboarding-next,
+.onboarding-skip,
+.story-close,
+.grimoire-hide-btn {
+  min-height: 2.5rem;
+}
+
+.story-close {
+  min-width: 2.5rem;
+}
+
+.grimoire-hide-btn {
+  padding: 0.45rem 0.9rem;
+}
+
+/* Zone de touche confortable sur mobile */
+@media (max-width: 640px) {
+  .audio-toggle {
+    min-height: 2.6rem;
+  }
+
+  .story-close {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+}
+
+/* Barre du haut compacte sur téléphone */
+@media (max-width: 640px) {
+  .discovery-pill {
+    gap: 0.4rem;
+    padding: 0.35rem 0.6rem;
+  }
+
+  .discovery-label {
+    font-size: 0.55rem;
+  }
+
+  .discovery-bar {
+    display: none;
+  }
+
+  .audio-toggle {
+    gap: 0.3rem;
+    padding: 0.45rem 0.55rem;
+  }
+
+  /* Le chat gardien reste présent sans manger l'étagère */
+  .grimoire-cat-scene {
+    scale: 0.8;
+    transform-origin: bottom left;
+  }
+
+  .grimoire-cat-anchor {
+    left: 0.4rem;
+  }
+}
+
+/* Le panneau d'histoire passe au-dessus du chat gardien */
+.story-panel {
+  z-index: 60;
+}
+
+/* Sur téléphone, Grimoire reste en bas de page au lieu de flotter sur l'étagère */
+@media (max-width: 640px) {
+  .grimoire-cat-anchor {
+    position: absolute;
+    bottom: 0.5rem;
+  }
+}

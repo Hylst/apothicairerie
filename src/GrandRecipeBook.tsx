@@ -1,10 +1,10 @@
 /*
- * Grand livre des recettes — interactif, poétique, avec 18 formules fantasques.
+ * Grand livre des recettes : interactif, poétique, avec 18 formules fantasques.
  * Animations de pages en 3D, favoris, onglets par catégorie et secrets d'apothicaire.
- * Créé par Hylst — Geoffroy.
+ * Créé par Hylst : Geoffroy.
  */
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 import { playSfx } from "./audio";
 import { cn } from "./utils/cn";
@@ -365,11 +365,31 @@ const RECIPES: Recipe[] = [
   },
 ];
 
-export function GrandRecipeBook() {
+export function GrandRecipeBook({ resetKey = 0 }: { resetKey?: number }) {
   const [index, setIndex] = useState(0);
   const [flipping, setFlipping] = useState<"next" | "prev" | false>(false);
   const [activeCategory, setActiveCategory] = useState<string>("Toutes");
-  const [favorites, setFavorites] = useState<Set<string>>(new Set());
+  const [favorites, setFavorites] = useState<Set<string>>(() => {
+    try {
+      const raw = localStorage.getItem("apothicairerie:favorites:v1");
+      const ids = raw ? (JSON.parse(raw) as unknown) : [];
+      return new Set(Array.isArray(ids) ? ids.filter((id): id is string => typeof id === "string") : []);
+    } catch {
+      return new Set();
+    }
+  });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem("apothicairerie:favorites:v1", JSON.stringify([...favorites]));
+    } catch {
+      /* stockage indisponible */
+    }
+  }, [favorites]);
+
+  useEffect(() => {
+    if (resetKey > 0) setFavorites(new Set());
+  }, [resetKey]);
 
   const filteredRecipes = useMemo(() => {
     if (activeCategory === "Toutes") return RECIPES;
@@ -537,7 +557,7 @@ export function GrandRecipeBook() {
 
             <div className="mt-8 pt-4 border-t border-[#8b5a28]/15 flex justify-between items-center text-xs font-serif text-[#8c5320]/70">
               <span>L'Apothicairerie de Racine-de-Lune</span>
-              <span>— Page {safeIndex * 2 + 1} —</span>
+              <span>Page {safeIndex * 2 + 1}</span>
             </div>
           </div>
 
@@ -571,7 +591,7 @@ export function GrandRecipeBook() {
             </div>
 
             <div className="mt-8 pt-4 border-t border-[#8b5a28]/15 flex justify-between items-center text-xs font-serif text-[#8c5320]/70">
-              <span>— Page {safeIndex * 2 + 2} —</span>
+              <span>Page {safeIndex * 2 + 2}</span>
               <span>Grimoire du Maître</span>
             </div>
           </div>
